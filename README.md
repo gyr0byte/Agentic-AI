@@ -134,7 +134,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 | :--- | :--- | :--- | :--- |
 | **Python** | `>=3.12` (`.python-version`: `3.12`) | Primary implementation language | [Python 3.12 Docs](https://docs.python.org/3.12/) |
 | **uv (`uv_build`)** | `uv_build>=0.13.0,<0.14.0` | Configured Python build backend | [uv Docs](https://docs.astral.sh/uv/) |
-| **Git** | Local repository initialized | Version control | [Git Docs](https://git-scm.com/doc) |
+| **Git** | Local repository initialized | Version control | [Git Docs](https://git-scm.com/docs) |
 
 ### Target Frameworks and Domain Areas (Planned)
 
