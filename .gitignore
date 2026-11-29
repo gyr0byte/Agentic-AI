@@ -1,0 +1,97 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials and local environment configuration
+.secrets/
+secrets.*
+!.secrets.example
+!.secrets.template
+
+# IDE and operating system files
+.vscode/
+.idea/
+.fleet/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~*
+
+# Test, type-checking, and linting caches
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+
+# Python build and distribution artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Downloaded model weights and model caches
+model_cache/
+model-cache/
+.cache/huggingface/
+.cache/torch/
+.cache/transformers/
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Generated vector database storage
+chroma/
+chroma_db/
+vector_store/
+vectorstore/
+vector_db/
+qdrant_storage/
+weaviate_data/
+milvus_data/
+faiss_index/
+*.faiss
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Local evaluation outputs and generated artifacts
+eval_results/
+evaluation_results/
+evaluation_outputs/
+artifacts/
+outputs/
+generated/
