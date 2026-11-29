@@ -1,0 +1,84 @@
+# ==============================================================================
+# Core Utilities & Configuration
+# ==============================================================================
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+
+# ==============================================================================
+# Module 01: LangChain & Model Integrations
+# ==============================================================================
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+
+# ==============================================================================
+# Module 02: LangGraph (Stateful Agent Orchestration & Persistence)
+# ==============================================================================
+langgraph
+langgraph-checkpoint-sqlite
+
+# ==============================================================================
+# Module 03: Retrieval-Augmented Generation (RAG)
+# ==============================================================================
+pypdf
+pymupdf
+beautifulsoup4
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-chroma
+chromadb
+
+# ==============================================================================
+# Module 04: Vectorless RAG (Lexical & Structure-Aware Retrieval)
+# ==============================================================================
+rank-bm25
+# Optional SDK (install in a separate/module-specific env if its strict
+# litellm/openai version pins conflict with other packages):
+# pageindex
+
+# ==============================================================================
+# Module 05: Deep Agents
+# ==============================================================================
+deepagents
+
+# ==============================================================================
+# Module 06: AI Guardrails
+# ==============================================================================
+# Uncomment when starting Module 06 (guardrails-ai pins strict openai/litellm
+# and opentelemetry bounds in some releases):
+# guardrails-ai
+
+# ==============================================================================
+# Module 07: LLM Evaluation & Observability
+# ==============================================================================
+langsmith
+ragas
+# Optional pytest-native evaluator (often shares strict opentelemetry pins
+# with chromadb; uncomment or isolate when needed):
+# deepeval
+
+# ==============================================================================
+# Module 08: LLM Gateways
+# ==============================================================================
+litellm
+openai
+
+# ==============================================================================
+# Optional Additional Model Providers & Vector Stores
+# ==============================================================================
+# langchain-openai
+# langchain-anthropic
+# langchain-ollama
+# qdrant-client
+
+# ==============================================================================
+# Notebooks & Testing
+# ==============================================================================
+ipykernel
+jupyter
+pytest
