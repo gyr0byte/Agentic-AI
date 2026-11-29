@@ -1,7 +1,7 @@
 # Agentic-AI-Learning
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![Build Backend](https://img.shields.io/badge/Build-uv__build-DE5FE9?style=flat-square)
+![uv](https://img.shields.io/badge/Package_Manager-uv-DE5FE9?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-Not_Started-1C3C3C?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-Not_Started-1C3C3C?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG_%26_Vectorless_RAG-Not_Started-2B5B84?style=flat-square)
@@ -10,7 +10,7 @@
 
 An independent, hands-on engineering repository dedicated to learning and prototyping modern Agentic AI systems in Python. This workspace covers foundational LLM orchestration, stateful agent graphs, vector and vectorless retrieval architectures, long-horizon agent harnesses, runtime safety guardrails, automated evaluation, and LLM gateway infrastructure.
 
-> **Repository Status:** Initialized (pre-implementation). No modules, scripts, notebooks, or third-party dependencies have been implemented or installed yet.
+> **Repository Status:** Initialized (pre-implementation). Baseline dependencies are configured in `pyproject.toml` and `requirements.txt`; no modules, scripts, or notebooks have been implemented yet.
 
 ## Table of Contents
 
@@ -133,12 +133,12 @@ The following baseline configuration is currently present in [pyproject.toml](py
 | Component | Configuration | Purpose | Reference |
 | :--- | :--- | :--- | :--- |
 | **Python** | `>=3.12` (`.python-version`: `3.12`) | Primary implementation language | [Python 3.12 Docs](https://docs.python.org/3.12/) |
-| **uv (`uv_build`)** | `uv_build>=0.13.0,<0.14.0` | Configured Python build backend | [uv Docs](https://docs.astral.sh/uv/) |
+| **uv** | Unpackaged project (`pyproject.toml`, `requirements.txt`) | Dependency and environment management | [uv Docs](https://docs.astral.sh/uv/) |
 | **Git** | Local repository initialized | Version control | [Git Docs](https://git-scm.com/docs) |
 
 ### Target Frameworks and Domain Areas (Planned)
 
-> **Note:** No third-party Python packages are currently listed in `pyproject.toml` (`dependencies = []`) or installed. Specific libraries for each domain below will be evaluated and documented as modules are implemented.
+> **Note:** Core learning dependencies are declared in [pyproject.toml](pyproject.toml) and [requirements.txt](requirements.txt). Optional module-specific tools (such as `pageindex`, `guardrails-ai`, and `deepeval`) remain commented in [requirements.txt](requirements.txt) for selective use as modules are implemented.
 
 | Technology / Area | Role in Curriculum | Status | Reference |
 | :--- | :--- | :--- | :--- |
@@ -180,9 +180,10 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 ### Current State
 
-This repository is at the initial setup stage and currently contains only baseline project metadata and repository configuration:
+This repository is at the initial setup stage and currently contains baseline project metadata, dependency configuration, and repository documentation:
 
-- [pyproject.toml](pyproject.toml) — Project metadata (`requires-python = ">=3.12"`, `dependencies = []`, `uv_build` backend)
+- [pyproject.toml](pyproject.toml) — Project metadata (`requires-python = ">=3.12"`) and resolved dependency list
+- [requirements.txt](requirements.txt) — Module-grouped Python dependencies and optional package notes
 - [.python-version](.python-version) — Pinned Python baseline (`3.12`)
 - [README.md](README.md) — Project overview and learning roadmap
 - [.gitignore](.gitignore) — Exclusions for virtual environments, credentials, caches, model weights, local databases, vector stores, and evaluation outputs
@@ -196,9 +197,9 @@ This repository is at the initial setup stage and currently contains only baseli
 
 ### Setup Notes
 
-- Directory structure, environment configuration, and module-specific dependencies are managed manually as each topic is implemented.
+- Directory structure, environment configuration, and module implementation are managed manually as each topic is built.
 - Sensitive credentials must be kept in `.env` or `.env.*` files (excluded via [.gitignore](.gitignore)); only sanitized templates such as `.env.example` or `.env.template` should be tracked in Git.
-- Dependency declarations and runnable setup instructions will be added to [pyproject.toml](pyproject.toml) and this section as individual modules are built.
+- Optional module-specific dependencies commented in [requirements.txt](requirements.txt) can be enabled or isolated per module as needed.
 
 ## Future Goals
 
