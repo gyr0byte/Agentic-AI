@@ -1,97 +1,216 @@
-# Python virtual environments
-venv/
+# ==============================================================================
+# Python Virtual Environments
+# ==============================================================================
 .venv/
+venv/
 env/
-.env/
-.env.*
-!.env.example
-!.env.template
-!.env.sample
+ENV/
+.virtualenv/
+.conda/
 
-# Python bytecode and caches
+# ==============================================================================
+# Python Bytecode and Cache Files
+# ==============================================================================
 __pycache__/
 *.py[cod]
 *$py.class
 .Python
+*.so
+*.pyd
 
-# Jupyter
+# ==============================================================================
+# Jupyter Notebook Checkpoints
+# ==============================================================================
 .ipynb_checkpoints/
+*/.ipynb_checkpoints/
 
-# Credentials and local environment configuration
+# ==============================================================================
+# Environment Variables and API Credentials
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.toml
 .secrets/
-secrets.*
-!.secrets.example
-!.secrets.template
+*credentials*.json
+*secret*.json
 
-# IDE and operating system files
+# ==============================================================================
+# IDE-Specific and Operating System Files
+# ==============================================================================
+# IDEs and editors
 .vscode/
 .idea/
-.fleet/
-.DS_Store
-Thumbs.db
-Desktop.ini
+*.iml
+.project
+.pydevproject
+.settings/
+.cursor/
+.zed/
+*.swp
+*.swo
+*~
 
-# Logs and temporary files
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# Logs and Temporary Files
+# ==============================================================================
 *.log
+logs/
 *.tmp
 *.temp
 *.bak
-*.swp
-*.swo
-~*
+*.orig
+tmp/
+temp/
+.cache/
 
-# Test, type-checking, and linting caches
+# ==============================================================================
+# Testing and Linting Caches
+# ==============================================================================
 .pytest_cache/
-.coverage
-.coverage.*
-coverage.xml
-htmlcov/
-.mypy_cache/
-.pyright/
-.ruff_cache/
 .tox/
 .nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
 
-# Python build and distribution artifacts
+# ==============================================================================
+# Python Build and Distribution Artifacts
+# ==============================================================================
 build/
 dist/
+sdist/
+wheels/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
 *.egg-info/
+*.egg
+*.whl
+.installed.cfg
+MANIFEST
 pip-wheel-metadata/
 
-# Downloaded model weights and model caches
-model_cache/
-model-cache/
-.cache/huggingface/
-.cache/torch/
-.cache/transformers/
+# ==============================================================================
+# Downloaded Model Weights and Model Caches
+# ==============================================================================
 *.safetensors
 *.gguf
-*.onnx
+*.ggml
 *.pt
 *.pth
+*.onnx
 *.ckpt
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.mlmodel
+.huggingface/
+hf_cache/
+.hf_cache/
+model_cache/
+.model_cache/
+model_weights/
+downloaded_models/
 
-# Generated vector database storage
+# ==============================================================================
+# Generated Vector Database Storage
+# ==============================================================================
+.chroma/
 chroma/
 chroma_db/
-vector_store/
-vectorstore/
-vector_db/
+chromadb/
+.qdrant/
 qdrant_storage/
-weaviate_data/
-milvus_data/
+qdrant_data/
+lancedb/
+*.lance/
 faiss_index/
 *.faiss
+*.index
+milvus_data/
+weaviate_data/
+vector_db/
+.vector_db/
+vector_store_data/
+vectorstore/
+.vectorstore/
 
-# Local database files
+# ==============================================================================
+# Local Database Files
+# ==============================================================================
 *.db
+*.db-shm
+*.db-wal
 *.sqlite
 *.sqlite3
+*.sqlite3-journal
+*.duckdb
+*.duckdb.wal
+*.kuzu
+kuzu_db/
 
-# Local evaluation outputs and generated artifacts
+# ==============================================================================
+# Local Evaluation Outputs and Generated Artifacts
+# ==============================================================================
 eval_results/
-evaluation_results/
+eval_outputs/
 evaluation_outputs/
+.eval_cache/
+*.eval.json
+*.eval.csv
+eval_report*.html
+eval_report*.json
+.deepeval/
+.ragas/
+mlruns/
+wandb/
 artifacts/
-outputs/
+.artifacts/
 generated/
+outputs/
+runs/
+traces/
+.traces/
+.langgraph_api/
