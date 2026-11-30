@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/Package_Manager-uv-DE5FE9?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-Not_Started-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-In_Progress-EAB308?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-Not_Started-1C3C3C?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG_%26_Vectorless_RAG-Not_Started-2B5B84?style=flat-square)
 ![Deep Agents](https://img.shields.io/badge/Deep_Agents-Not_Started-4B32C3?style=flat-square)
@@ -10,7 +10,7 @@
 
 An independent, hands-on engineering repository dedicated to learning and prototyping modern Agentic AI systems in Python. This workspace covers foundational LLM orchestration, stateful agent graphs, vector and vectorless retrieval architectures, long-horizon agent harnesses, runtime safety guardrails, automated evaluation, and LLM gateway infrastructure.
 
-> **Repository Status:** Initialized (pre-implementation). Baseline dependencies are configured in `pyproject.toml` and `requirements.txt`; no modules, scripts, or notebooks have been implemented yet.
+> **Repository Status:** In progress (`01-langchain` started). Completed notebooks are tracked in the [Learning Roadmap and Progress Tracker](#learning-roadmap-and-progress-tracker).
 
 ## Table of Contents
 
@@ -142,7 +142,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 | Technology / Area | Role in Curriculum | Status | Reference |
 | :--- | :--- | :--- | :--- |
-| **LangChain** | Core LLM abstractions, structured outputs, and tool interfaces | Not Started | [LangChain Docs](https://docs.langchain.com/) / [API Reference](https://reference.langchain.com/) |
+| **LangChain** | Core LLM abstractions, structured outputs, and tool interfaces | In Progress | [LangChain Docs](https://docs.langchain.com/) / [API Reference](https://reference.langchain.com/) |
 | **LangGraph** | Stateful agent graphs, persistence, and human-in-the-loop flows | Not Started | [LangChain & LangGraph Docs](https://docs.langchain.com/) |
 | **RAG & Vectorless RAG** | Embedding/hybrid retrieval and structure-guided tree retrieval | Not Started | — |
 | **Deep Agents** | Multi-step planning, subagent delegation, and context offloading | Not Started | — |
@@ -156,7 +156,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 | Module | Topic | Focus Areas | Status |
 | :--- | :--- | :--- | :--- |
-| **01** | LangChain | Prompting, structured outputs, runnables, tool calling | Not Started |
+| **01** | LangChain | Prompting, structured outputs, runnables, tool calling | In Progress |
 | **02** | LangGraph | State graphs, cycles, checkpointing, human-in-the-loop | Not Started |
 | **03** | Retrieval-Augmented Generation (RAG) | Chunking, dense/hybrid retrieval, reranking, grounding | Not Started |
 | **04** | Vectorless RAG | Hierarchical indexing, tree navigation, embedding-free search | Not Started |
@@ -168,6 +168,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 ### Progress Checklist
 
 - [ ] **Module 01 — LangChain:** Model interfaces, structured outputs, tool binding, and composable runnables
+  - [x] [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb) — LangChain v1 introduction: environment setup (`python-dotenv`, Groq), custom tool definition, and invoking an agent with `create_agent`
 - [ ] **Module 02 — LangGraph:** Stateful workflows, conditional edges, persistence, and human-in-the-loop controls
 - [ ] **Module 03 — Retrieval-Augmented Generation (RAG):** Ingestion, chunking, hybrid retrieval, reranking, and citation grounding
 - [ ] **Module 04 — Vectorless RAG:** Structural document trees, reasoning-based traversal, and vector vs. vectorless benchmarks
@@ -180,9 +181,11 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 ### Current State
 
-This repository is at the initial setup stage and currently contains baseline project metadata, dependency configuration, and repository documentation:
+This repository currently contains the project metadata, dependency lockfile, configuration, and initial learning module work:
 
+- [01-langchain/](01-langchain/) — Module 01 notebooks (completed: [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb))
 - [pyproject.toml](pyproject.toml) — Project metadata (`requires-python = ">=3.12"`) and resolved dependency list
+- [uv.lock](uv.lock) — Locked dependency graph resolved by `uv`
 - [requirements.txt](requirements.txt) — Module-grouped Python dependencies and optional package notes
 - [.python-version](.python-version) — Pinned Python baseline (`3.12`)
 - [README.md](README.md) — Project overview and learning roadmap
