@@ -169,6 +169,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 - [ ] **Module 01 — LangChain:** Model interfaces, structured outputs, tool binding, and composable runnables
   - [x] [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb) — LangChain v1 introduction: environment setup (`python-dotenv`, Groq), custom tool definition, and invoking an agent with `create_agent`
+  - [x] [2-modelintegration.ipynb](01-langchain/2-modelintegration.ipynb) — Model integration across Groq (`ChatGroq`), Google Gemini (`ChatGoogleGenerativeAI`), and Cohere (`ChatCohere`) via `init_chat_model`, plus `invoke`, `stream`, and `batch` execution
 - [ ] **Module 02 — LangGraph:** Stateful workflows, conditional edges, persistence, and human-in-the-loop controls
 - [ ] **Module 03 — Retrieval-Augmented Generation (RAG):** Ingestion, chunking, hybrid retrieval, reranking, and citation grounding
 - [ ] **Module 04 — Vectorless RAG:** Structural document trees, reasoning-based traversal, and vector vs. vectorless benchmarks
@@ -183,7 +184,7 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 This repository currently contains the project metadata, dependency lockfile, configuration, and initial learning module work:
 
-- [01-langchain/](01-langchain/) — Module 01 notebooks (completed: [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb))
+- [01-langchain/](01-langchain/) — Module 01 notebooks (completed: [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb), [2-modelintegration.ipynb](01-langchain/2-modelintegration.ipynb))
 - [pyproject.toml](pyproject.toml) — Project metadata (`requires-python = ">=3.12"`) and resolved dependency list
 - [uv.lock](uv.lock) — Locked dependency graph resolved by `uv`
 - [requirements.txt](requirements.txt) — Module-grouped Python dependencies and optional package notes
