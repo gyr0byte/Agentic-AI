@@ -8,7 +8,7 @@
 ![Deep Agents](https://img.shields.io/badge/Deep_Agents-Not_Started-4B32C3?style=flat-square)
 ![Safety and Eval](https://img.shields.io/badge/Guardrails_%7C_Eval_%7C_Gateways-Not_Started-0F766E?style=flat-square)
 
-An independent, hands-on engineering repository dedicated to learning and prototyping modern Agentic AI systems in Python. This workspace covers foundational LLM orchestration, stateful agent graphs, vector and vectorless retrieval architectures, long-horizon agent harnesses, runtime safety guardrails, automated evaluation, and LLM gateway infrastructure.
+An independent, hands-on engineering repository dedicated to learning and prototyping modern Agentic AI systems in Python. This workspace covers foundational LLM orchestration, stateful agent graphs, vector and vectorless retrieval architectures, long-horizon agent harnesses, runtime safety guardrails, automated evaluation, and LLM gateway infrastructure. 
 
 > **Repository Status:** In progress (`01-langchain` started). Completed notebooks are tracked in the [Learning Roadmap and Progress Tracker](#learning-roadmap-and-progress-tracker).
 
