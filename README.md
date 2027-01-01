@@ -170,6 +170,8 @@ The following baseline configuration is currently present in [pyproject.toml](py
 - [ ] **Module 01 — LangChain:** Model interfaces, structured outputs, tool binding, and composable runnables
   - [x] [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb) — LangChain v1 introduction: environment setup (`python-dotenv`, Groq), custom tool definition, and invoking an agent with `create_agent`
   - [x] [2-modelintegration.ipynb](01-langchain/2-modelintegration.ipynb) — Model integration across Groq (`ChatGroq`), Google Gemini (`ChatGoogleGenerativeAI`), and Cohere (`ChatCohere`) via `init_chat_model`, plus `invoke`, `stream`, and `batch` execution
+  - [x] [3-tools.ipynb](01-langchain/3-tools.ipynb) — Tool calling with `@tool`, binding tools via `bind_tools`, inspecting `tool_calls`, and running a manual tool execution loop
+  - [x] [4-messages.ipynb](01-langchain/4-messages.ipynb) — Text prompts vs. structured message types (`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`), message metadata, `usage_metadata`, conversation history, and manual tool-result continuation
 - [ ] **Module 02 — LangGraph:** Stateful workflows, conditional edges, persistence, and human-in-the-loop controls
 - [ ] **Module 03 — Retrieval-Augmented Generation (RAG):** Ingestion, chunking, hybrid retrieval, reranking, and citation grounding
 - [ ] **Module 04 — Vectorless RAG:** Structural document trees, reasoning-based traversal, and vector vs. vectorless benchmarks
@@ -184,7 +186,8 @@ The following baseline configuration is currently present in [pyproject.toml](py
 
 This repository currently contains the project metadata, dependency lockfile, configuration, and initial learning module work:
 
-- [01-langchain/](01-langchain/) — Module 01 notebooks (completed: [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb), [2-modelintegration.ipynb](01-langchain/2-modelintegration.ipynb))
+- [01-langchain/](01-langchain/) — Module 01 notebooks (completed: [1-langchainintro.ipynb](01-langchain/1-langchainintro.ipynb), [2-modelintegration.ipynb](01-langchain/2-modelintegration.ipynb), [3-tools.ipynb](01-langchain/3-tools.ipynb), [4-messages.ipynb](01-langchain/4-messages.ipynb))
+- [folderstructure.txt](folderstructure.txt) — Planned repository directory layout (`01-langchain/` through `08-llm-gateways/`; only `01-langchain/` exists so far)
 - [pyproject.toml](pyproject.toml) — Project metadata (`requires-python = ">=3.12"`) and resolved dependency list
 - [uv.lock](uv.lock) — Locked dependency graph resolved by `uv`
 - [requirements.txt](requirements.txt) — Module-grouped Python dependencies and optional package notes
